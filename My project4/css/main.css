@@ -1,0 +1,23 @@
+
+
+@import "./../fonts/bebasneue.zip";
+@import "./../fonts/roboto.zip";
+
+
+
+
+
+
+@import "./base/reset.css";
+@import "./base/base.css";
+
+
+@import "./blocks/header.css";
+@import "./blocks/section.css";
+@import "./blocks/card-trainer.css";
+@import "./blocks/section-beast.css";
+@import "./blocks/buttons.css";
+@import "./blocks/card-group.css";
+@import "./blocks/contacts.css";
+@import "./blocks/form.css";
+@import "./blocks/footer.css";

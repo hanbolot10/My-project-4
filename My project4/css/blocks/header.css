@@ -1,0 +1,101 @@
+
+
+.header{
+    padding-top: 30px;
+    height: 750px;
+
+    background-image: image-set(
+
+    url("./../../img/hero-bg.png") 1x,
+    url("./../../img/hero-bg.png") 2x
+
+    );
+
+    background-position: left top;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+
+
+.header-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.header-nav{
+    display: flex;
+    align-items: center;
+    column-gap: 50px;
+
+}
+
+
+.header-nav a{
+    transition: 0.3 ease-in;
+}
+
+
+.header-nav a:hover{
+    color: var(--accent);
+}
+
+
+.header-img{
+    padding-top: 125px;
+    text-align: right;
+}
+
+
+@media(max-width:800px){
+    .header-logo{
+        display: none;
+    }
+
+
+
+    .header-row{
+        justify-content: center;
+    }
+
+    .header-img{
+        text-align: center;
+    }
+}
+
+
+
+@media(max-width:600px){
+
+    .header{
+        height: auto;
+        padding-bottom: 60px;
+    }
+
+
+    .header-row{
+        flex-direction: column;
+        row-gap: 40px;
+    }
+
+
+    .header-nav{
+        flex-direction: column;
+        row-gap: 30px;
+    }
+
+
+
+
+    .header-logo{
+        display: block;
+    }
+
+
+    .header-img{
+        display: none;
+    }
+}
